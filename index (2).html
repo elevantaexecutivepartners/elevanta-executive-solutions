@@ -1,0 +1,308 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Elevanta Executive Solutions - International Recruitment and Executive Search.">
+<title>Elevanta Executive Solutions Ltd. | Global Talent & Executive Search</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#091a32;--navy2:#10294b;--gold:#c9a45c;--cream:#f7f5f0;--white:#fff;--text:#596779;--line:#e5e8ed}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:85px}
+body{font-family:'DM Sans',sans-serif;color:var(--navy);line-height:1.7}
+a{text-decoration:none;color:inherit}
+.container{width:min(1160px,90%);margin:auto}
+.topbar{background:#061326;color:#dce3ed;padding:9px 0;font-size:11px}
+.topbar .container{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:white;position:sticky;top:0;z-index:50;box-shadow:0 3px 18px #091a3210}
+.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand-mark{width:46px;height:46px;background:var(--navy);color:var(--gold);display:grid;place-items:center;font:26px Georgia;border:1px solid var(--gold)}
+.brand-name{font-weight:800;letter-spacing:1.5px;font-size:15px;line-height:1.2}
+.brand-name small{display:block;font-size:9px;letter-spacing:2.4px;color:var(--gold);margin-top:5px}
+.navlinks{display:flex;align-items:center;gap:19px;font-size:11px;font-weight:800}
+.navlinks a:hover{color:#b38a42}
+.nav-cta,.btn{display:inline-block;background:var(--gold);color:var(--navy);padding:13px 20px;font-weight:800;font-size:11px;letter-spacing:.5px;border:0;cursor:pointer}
+.nav-cta:hover,.btn:hover{background:#dfbd7b}
+.menu-btn{display:none;background:none;border:0;font-size:27px;color:var(--navy)}
+.hero{background:linear-gradient(90deg,rgba(5,19,39,.96),rgba(5,19,39,.76),rgba(5,19,39,.3)),url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1900&q=85') center/cover;color:white;min-height:610px;display:flex;align-items:center}
+.hero-content{max-width:760px;padding:90px 0}
+.eyebrow{color:var(--gold);font-size:11px;letter-spacing:3px;font-weight:800;text-transform:uppercase}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.2}
+.hero h1{font-size:clamp(39px,6vw,68px);margin:22px 0}
+.hero p{font-size:16px;color:#e1e7ef;max-width:680px}
+.hero-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:30px}
+.btn-outline{border:1px solid white;color:white;padding:12px 21px;font-size:12px;font-weight:700}
+.btn-outline:hover{background:white;color:var(--navy)}
+.trustline{margin-top:38px;color:#d8deea;font-size:12px;letter-spacing:1px}
+section{padding:86px 0}
+.section-head{max-width:740px;margin-bottom:38px}
+.section-head h2{font-size:clamp(30px,4vw,43px);margin:12px 0 16px}
+.section-head p{color:var(--text)}
+.center{text-align:center;margin-left:auto;margin-right:auto}
+.about-grid,.founder-grid,.contact-grid,.two-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about-image{min-height:390px;background:url('https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=85') center/cover;position:relative}
+.image-label{position:absolute;bottom:22px;left:22px;background:var(--navy);color:white;padding:18px 22px;max-width:240px}
+.image-label strong{display:block;color:var(--gold);font:26px Georgia}
+.about-copy p,.founder-copy p{color:var(--text);margin:15px 0}
+.gold-line{width:55px;height:3px;background:var(--gold);margin:20px 0}
+.value-grid,.service-grid,.industry-grid,.market-grid,.insight-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.value-card,.service-card,.industry-card,.market-card,.insight-card{padding:25px;background:white;border:1px solid var(--line);height:100%}
+.value-card h3,.service-card h3,.industry-card h3,.market-card h3,.insight-card h3{font-size:19px;margin:10px 0}
+.value-card p,.service-card p,.industry-card p,.market-card p,.insight-card p{font-size:13px;color:var(--text)}
+.icon{font-size:25px;color:var(--gold)}
+.soft{background:var(--cream)}
+.dark{background:var(--navy);color:white}
+.dark .section-head p{color:#c2ccda}
+.dark .service-card,.dark .value-card{background:#10294b;border-color:#29415f}
+.dark .service-card p,.dark .value-card p{color:#c2ccda}
+.service-card{transition:.25s}
+.service-card:hover{transform:translateY(-5px);border-color:var(--gold)}
+.service-number{font-size:11px;color:var(--gold);letter-spacing:2px;font-weight:800}
+.industry-card h3{font-family:'DM Sans',sans-serif;font-size:15px}
+.market-card{background:var(--navy);color:white;border:0}
+.market-card p{color:#c6d0de}
+.market-card h3{color:var(--gold)}
+.steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.step-card{padding:25px;background:white;border:1px solid var(--line);height:100%}
+.step-num{font:36px Georgia;color:var(--gold)}
+.step-card h3{font-size:19px;margin:10px 0}
+.step-card p{font-size:13px;color:var(--text)}
+.panel{padding:36px;background:white;border:1px solid var(--line)}
+.panel h3{font-size:27px;margin-bottom:14px}
+.panel p{color:var(--text);font-size:14px;margin-bottom:18px}
+.panel ul{padding-left:18px;color:var(--text);font-size:13px;margin-bottom:22px}
+.panel li{margin:7px 0}
+.founder-photo{min-height:390px;background:linear-gradient(140deg,#10294b,#07172c);display:grid;place-items:center;color:var(--gold);font:100px Georgia;border:1px solid var(--gold)}
+.founder-copy h2{font-size:36px;margin:10px 0}
+.quote{border-left:3px solid var(--gold);padding:15px 22px;color:var(--text);font-style:italic;margin:25px 0}
+.faq-item{border-bottom:1px solid var(--line);padding:20px 0}
+.faq-item summary{font-weight:700;cursor:pointer}
+.faq-item p{color:var(--text);font-size:14px;padding-top:12px}
+.contact-card{background:var(--navy);color:white;padding:34px}
+.contact-card p{color:#c4cfdd;font-size:14px;margin:12px 0}
+.contact-card a{color:var(--gold);overflow-wrap:anywhere}
+.contact-form label{display:block;font-size:12px;font-weight:700;margin:12px 0 5px}
+.contact-form input,.contact-form textarea,.contact-form select{width:100%;padding:13px;border:1px solid var(--line);font:inherit;font-size:14px;background:white}
+.contact-form textarea{min-height:120px;resize:vertical}
+.contact-form button{margin-top:16px;width:100%}
+footer{background:#061326;color:#d0d8e4;padding:50px 0 20px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:35px}
+footer h3{color:white;font-size:18px;margin-bottom:15px}
+footer p,footer a{font-size:12px;color:#aeb9c9}
+footer a{display:block;margin:8px 0}
+.footer-bottom{border-top:1px solid #26364c;margin-top:35px;padding-top:18px;font-size:11px;color:#aeb9c9}
+.disclaimer{font-size:11px;color:#9ba8ba;margin-top:16px}
+@media(max-width:900px){.navlinks{gap:10px;font-size:10px}.nav-cta{display:none}.steps-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.topbar .container{justify-content:center;text-align:center}.nav{height:72px}.menu-btn{display:block}.navlinks{display:none;position:absolute;top:72px;left:0;width:100%;background:white;padding:20px 5%;box-shadow:0 10px 15px #0001;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.navlinks a{font-size:14px;padding:7px 0}.hero{min-height:540px}.hero-content{padding:70px 0}.about-grid,.founder-grid,.contact-grid,.two-grid{grid-template-columns:1fr;gap:28px}.value-grid,.service-grid,.industry-grid,.market-grid,.insight-grid{grid-template-columns:1fr 1fr}.footer-grid{grid-template-columns:1fr}.about-image{min-height:280px}section{padding:65px 0}}
+@media(max-width:430px){.value-grid,.service-grid,.industry-grid,.market-grid,.insight-grid,.steps-grid{grid-template-columns:1fr}.brand-name{font-size:13px}.brand-mark{width:39px;height:39px}}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="container">
+<span>INTERNATIONAL RECRUITMENT & EXECUTIVE SEARCH</span>
+<span>Connecting Talent. Advancing Organisations.</span>
+</div></div>
+
+<header><div class="container nav">
+<a class="brand" href="#home"><div class="brand-mark">E</div><div class="brand-name">ELEVANTA<small>EXECUTIVE SOLUTIONS LTD.</small></div></a>
+<button class="menu-btn" id="menuBtn" aria-label="Open navigation">☰</button>
+<nav class="navlinks" id="navlinks">
+<a href="#home">HOME</a><a href="#about">ABOUT</a><a href="#services">SERVICES</a><a href="#industries">INDUSTRIES</a><a href="#markets">MARKETS</a><a href="#employers">EMPLOYERS</a><a href="#candidates">CANDIDATES</a><a href="#contact">CONTACT</a>
+</nav>
+<a class="nav-cta" href="#contact">START A CONVERSATION</a>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="container"><div class="hero-content">
+<div class="eyebrow">A Global Perspective on Talent</div>
+<h1>Exceptional Talent.<br>Stronger Organisations.<br>Lasting Impact.</h1>
+<p>Elevanta Executive Solutions connects organisations with capable professionals through thoughtful recruitment, executive search and talent advisory support. We believe the right people can transform businesses, strengthen leadership and create lasting value.</p>
+<div class="hero-actions"><a class="btn" href="#employers">FOR EMPLOYERS</a><a class="btn-outline" href="#candidates">FOR CANDIDATES</a></div>
+<div class="trustline">PEOPLE &nbsp; • &nbsp; LEADERSHIP &nbsp; • &nbsp; ORGANISATIONAL GROWTH</div>
+</div></div></section>
+
+<section id="about"><div class="container about-grid">
+<div class="about-image"><div class="image-label"><strong>People First.</strong> Purpose-led recruitment and meaningful professional connections.</div></div>
+<div class="about-copy"><div class="eyebrow">Who We Are</div>
+<h2 style="font-size:40px;margin-top:12px">Building Meaningful Connections Between Talent and Opportunity</h2><div class="gold-line"></div>
+<p>Elevanta Executive Solutions Ltd. is an international recruitment and executive search firm focused on connecting organisations with professionals whose capabilities, experience and ambitions align with business needs.</p>
+<p>Our approach recognises that recruitment is more than filling a vacancy. It is about understanding organisational priorities, identifying relevant talent, evaluating professional suitability and supporting informed hiring decisions.</p>
+<p>We aim to build trusted relationships with employers and candidates through professionalism, clear communication, discretion and a commitment to quality.</p>
+<a class="btn" href="#services">EXPLORE OUR SERVICES</a>
+</div></div></section>
+
+<section class="soft"><div class="container">
+<div class="section-head center"><div class="eyebrow">Our Foundation</div><h2>Purpose, Direction and Principles</h2><p>The principles that guide our relationships, decisions and approach to recruitment.</p></div>
+<div class="value-grid">
+<div class="value-card"><div class="icon">◎</div><h3>Our Mission</h3><p>Bridge global talent and organisational opportunities through trusted recruitment partnerships.</p></div>
+<div class="value-card"><div class="icon">◇</div><h3>Our Vision</h3><p>To become a trusted international recruitment partner recognised for connecting talent, leadership and opportunity.</p></div>
+<div class="value-card"><div class="icon">✦</div><h3>Our Purpose</h3><p>To help organisations access relevant talent and help professionals discover opportunities where they can contribute and grow.</p></div>
+</div></div></section>
+
+<section class="dark" id="services"><div class="container">
+<div class="section-head"><div class="eyebrow">What We Do</div><h2>Our Recruitment and Talent Solutions</h2><p>Our service portfolio is designed to support organisations across different hiring needs, from specialist appointments to leadership search and broader talent acquisition.</p></div>
+<div class="service-grid">
+<article class="service-card"><div class="service-number">SERVICE 01</div><h3>Executive Search</h3><p>Structured identification and engagement of senior leaders and executives for strategically important appointments.</p></article>
+<article class="service-card"><div class="service-number">SERVICE 02</div><h3>Permanent Recruitment</h3><p>Support with identifying and evaluating professionals for long-term positions across organisational functions.</p></article>
+<article class="service-card"><div class="service-number">SERVICE 03</div><h3>International Recruitment</h3><p>Cross-border talent sourcing and recruitment support aligned with relevant local employment requirements.</p></article>
+<article class="service-card"><div class="service-number">SERVICE 04</div><h3>Leadership Recruitment</h3><p>Search support for directors, heads of department, senior managers and leadership appointments.</p></article>
+<article class="service-card"><div class="service-number">SERVICE 05</div><h3>Board and Non-Executive Search</h3><p>Identification of experienced professionals for board, advisory and non-executive leadership opportunities.</p></article>
+<article class="service-card"><div class="service-number">SERVICE 06</div><h3>Specialist Recruitment</h3><p>Talent identification for technical, professional and specialist roles requiring specific expertise.</p></article>
+<article class="service-card"><div class="service-number">SERVICE 07</div><h3>Talent Mapping</h3><p>Research into talent markets, professional communities and potential candidate pools for future hiring.</p></article>
+<article class="service-card"><div class="service-number">SERVICE 08</div><h3>Candidate Sourcing</h3><p>Targeted research and outreach to identify professionals whose experience may align with a role.</p></article>
+<article class="service-card"><div class="service-number">SERVICE 09</div><h3>Candidate Assessment</h3><p>Structured review of professional experience, role alignment, qualifications and relevant competencies.</p></article>
+<article class="service-card"><div class="service-number">SERVICE 10</div><h3>Recruitment Process Support</h3><p>Assistance with candidate coordination, interview scheduling and communication throughout selection.</p></article>
+<article class="service-card"><div class="service-number">SERVICE 11</div><h3>Talent Acquisition Advisory</h3><p>Practical guidance on hiring priorities, role requirements and recruitment process planning.</p></article>
+<article class="service-card"><div class="service-number">SERVICE 12</div><h3>Confidential Search</h3><p>Discreet search support for sensitive appointments, subject to agreed confidentiality arrangements.</p></article>
+<article class="service-card"><div class="service-number">SERVICE 13</div><h3>Contract and Interim Recruitment</h3><p>Support in identifying professionals for temporary, project-based and interim assignments.</p></article>
+<article class="service-card"><div class="service-number">SERVICE 14</div><h3>Recruitment Research</h3><p>Market intelligence, role research and candidate landscape insights to inform hiring decisions.</p></article>
+<article class="service-card"><div class="service-number">SERVICE 15</div><h3>Candidate Career Support</h3><p>Professional guidance on presenting relevant experience and preparing for recruitment conversations.</p></article>
+</div>
+<p class="disclaimer">Service availability is subject to engagement scope, resources, applicable licensing and regulatory requirements in each jurisdiction.</p>
+</div></section>
+
+<section id="industries"><div class="container">
+<div class="section-head center"><div class="eyebrow">Sector Knowledge</div><h2>Industries We Aim to Serve</h2><p>Our industry focus spans established sectors and evolving markets where capable professionals and effective leadership matter.</p></div>
+<div class="industry-grid">
+<div class="industry-card"><div class="icon">▤</div><h3>Banking and Finance</h3><p>Banking, financial services, investment and financial management talent.</p></div>
+<div class="industry-card"><div class="icon">⌘</div><h3>Technology and IT</h3><p>Technology leadership, software, digital transformation and IT specialists.</p></div>
+<div class="industry-card"><div class="icon">⚙</div><h3>Engineering</h3><p>Engineering, infrastructure, technical operations and project professionals.</p></div>
+<div class="industry-card"><div class="icon">✚</div><h3>Healthcare</h3><p>Healthcare management, clinical leadership and healthcare professionals.</p></div>
+<div class="industry-card"><div class="icon">♙</div><h3>Executive Leadership</h3><p>Executive management, board-level and senior organisational appointments.</p></div>
+<div class="industry-card"><div class="icon">⚡</div><h3>Energy and Oil & Gas</h3><p>Energy operations, technical leadership and industry specialists.</p></div>
+<div class="industry-card"><div class="icon">▣</div><h3>Education</h3><p>Educational leadership, academic management and specialist educators.</p></div>
+<div class="industry-card"><div class="icon">▦</div><h3>Manufacturing</h3><p>Production, supply chain, quality and manufacturing management.</p></div>
+<div class="industry-card"><div class="icon">§</div><h3>Legal and Professional Services</h3><p>Legal, compliance, consulting and professional service appointments.</p></div>
+<div class="industry-card"><div class="icon">◇</div><h3>Consumer and Retail</h3><p>Retail leadership, commercial operations and consumer-sector talent.</p></div>
+</div></div></section>
+
+<section class="soft" id="markets"><div class="container">
+<div class="section-head center"><div class="eyebrow">International Outlook</div><h2>Markets of Strategic Focus</h2><p>We seek to develop recruitment relationships across international markets, with an approach that respects local employment practices and requirements.</p></div>
+<div class="market-grid">
+<div class="market-card"><div class="icon">01</div><h3>Europe</h3><p>Professional and leadership talent opportunities across European markets.</p></div>
+<div class="market-card"><div class="icon">02</div><h3>United Kingdom</h3><p>Recruitment relationships across UK industries and professional communities.</p></div>
+<div class="market-card"><div class="icon">03</div><h3>North America</h3><p>Talent engagement across relevant sectors and professional networks.</p></div>
+<div class="market-card"><div class="icon">04</div><h3>Asia</h3><p>Connecting with diverse professional markets and emerging opportunities.</p></div>
+<div class="market-card"><div class="icon">05</div><h3>Australia</h3><p>Exploring professional and organisational recruitment opportunities.</p></div>
+</div></div></section>
+
+<section><div class="container">
+<div class="section-head center"><div class="eyebrow">Our Approach</div><h2>A Thoughtful Recruitment Process</h2><p>Effective recruitment requires clarity, careful evaluation and communication at every stage.</p></div>
+<div class="steps-grid">
+<div class="step-card"><div class="step-num">01</div><h3>Understand</h3><p>Clarify the organisation's needs, role expectations and desired outcomes.</p></div>
+<div class="step-card"><div class="step-num">02</div><h3>Identify</h3><p>Research relevant talent pools and identify professionals for consideration.</p></div>
+<div class="step-card"><div class="step-num">03</div><h3>Evaluate</h3><p>Review experience, suitability and alignment against agreed role criteria.</p></div>
+<div class="step-card"><div class="step-num">04</div><h3>Connect</h3><p>Coordinate introductions and support communication through the selection process.</p></div>
+</div></div></section>
+
+<section class="soft" id="employers"><div class="container two-grid">
+<div><div class="eyebrow">For Employers</div><h2 style="font-size:39px;margin:14px 0">Find the People Who Can Move Your Organisation Forward</h2>
+<p style="color:var(--text)">The quality of an organisation's people has a direct influence on its performance, culture and long-term direction. We aim to understand your requirements before identifying professionals for consideration.</p>
+<div class="quote">The objective is not simply to fill a position. It is to help identify the right professional for the responsibilities and ambitions of the organisation.</div>
+<a class="btn" href="mailto:david.o.elevantapartner@gmail.com?subject=Employer%20Recruitment%20Enquiry">DISCUSS YOUR HIRING NEEDS</a></div>
+<div class="panel"><h3>Employer Support</h3><p>Organisations can contact us to discuss:</p><ul>
+<li>Executive and senior leadership appointments</li><li>Specialist and professional recruitment</li><li>International talent sourcing requirements</li><li>Confidential recruitment assignments</li><li>Talent mapping and recruitment research</li><li>Recruitment process support</li></ul>
+<a href="mailto:david.o.elevantapartner@gmail.com?subject=Employer%20Recruitment%20Enquiry" class="btn">CONTACT OUR TEAM</a></div>
+</div></section>
+
+<section id="candidates"><div class="container two-grid">
+<div class="panel"><h3>Candidate Engagement</h3><p>Professionals interested in exploring potential opportunities can introduce themselves and share their professional background.</p><ul>
+<li>Share an up-to-date CV or professional profile</li><li>Outline your experience and areas of expertise</li><li>Identify your preferred role and location</li><li>Discuss relevant opportunities with our team</li><li>Receive communication about suitable next steps</li></ul>
+<a class="btn" href="mailto:samdavid.elevantapartners@gmail.com?subject=Candidate%20Enquiry">INTRODUCE YOURSELF</a></div>
+<div><div class="eyebrow">For Candidates</div><h2 style="font-size:39px;margin:14px 0">Your Experience Deserves the Right Conversation</h2>
+<p style="color:var(--text)">We recognise the value of professional experience, specialist knowledge and leadership capability. Our objective is to encourage clear, respectful and relevant conversations between professionals and organisations.</p>
+<div class="quote">A meaningful career opportunity begins with understanding the professional behind the CV.</div>
+<p style="font-size:13px;color:var(--text)">Submitting your details does not guarantee an interview, placement or employment offer. Candidate information should only be shared with appropriate consent.</p></div>
+</div></section>
+
+<section class="soft" id="founder"><div class="container founder-grid">
+<div class="founder-photo">DE</div>
+<div class="founder-copy"><div class="eyebrow">Leadership</div><h2>David Ojiabuna Elevanta</h2>
+<p><strong>Founder | Elevanta Executive Solutions Ltd.</strong></p><div class="gold-line"></div>
+<p>David Ojiabuna Elevanta leads the vision behind Elevanta Executive Solutions, with an interest in professional recruitment, executive talent engagement and building meaningful connections between organisations and people.</p>
+<p>The company's direction is built around a simple belief: recruitment should be approached with professionalism, purpose and respect for the people and organisations involved.</p>
+<p>Through Elevanta, the ambition is to develop trusted relationships and support recruitment conversations across international markets.</p></div>
+</div></section>
+
+<section><div class="container">
+<div class="section-head center"><div class="eyebrow">Knowledge and Perspective</div><h2>Our Recruitment Philosophy</h2><p>Strong recruitment partnerships are built through consistent principles.</p></div>
+<div class="insight-grid">
+<div class="insight-card"><div class="icon">01</div><h3>Quality Over Volume</h3><p>Relevant candidate identification and careful evaluation matter more than simply producing large numbers of profiles.</p></div>
+<div class="insight-card"><div class="icon">02</div><h3>Relationships Matter</h3><p>Respectful communication and professional trust create stronger recruitment relationships.</p></div>
+<div class="insight-card"><div class="icon">03</div><h3>Context Is Essential</h3><p>Understanding the role, organisation and professional background supports better-informed decisions.</p></div>
+</div></div></section>
+
+<section class="soft" id="faq"><div class="container">
+<div class="section-head center"><div class="eyebrow">Frequently Asked Questions</div><h2>Questions and Answers</h2></div>
+<div style="max-width:850px;margin:auto">
+<details class="faq-item"><summary>What does Elevanta Executive Solutions do?</summary><p>Elevanta is an international recruitment and executive search firm focused on connecting organisations with relevant professional and leadership talent.</p></details>
+<details class="faq-item"><summary>Which industries do you focus on?</summary><p>Our stated industry focus includes banking and finance, technology, engineering, healthcare, executive leadership, energy, education, manufacturing, legal and professional services, and consumer and retail.</p></details>
+<details class="faq-item"><summary>Which markets are you interested in serving?</summary><p>Our strategic markets of focus include Europe, the United Kingdom, North America, Asia and Australia. This does not imply physical offices or established operations in every market.</p></details>
+<details class="faq-item"><summary>How can an organisation discuss a recruitment requirement?</summary><p>Employers can contact us by email with a brief outline of the position, hiring needs, location and preferred timeline.</p></details>
+<details class="faq-item"><summary>How can a candidate introduce themselves?</summary><p>Candidates can email their CV and a short introduction outlining their experience, preferred roles and location.</p></details>
+<details class="faq-item"><summary>Does submitting a CV guarantee employment?</summary><p>No. Submission of a CV does not guarantee an interview, selection, placement or employment offer. Opportunities depend on employer requirements and selection decisions.</p></details>
+<details class="faq-item"><summary>Does Elevanta charge candidates?</summary><p>Any fees, services or candidate support arrangements must be clearly explained and agreed in advance, and must comply with applicable recruitment laws and regulations.</p></details>
+</div></div></section>
+
+<section id="contact"><div class="container">
+<div class="section-head center"><div class="eyebrow">Let's Connect</div><h2>Start a Professional Conversation</h2><p>Whether you represent an organisation seeking talent or a professional exploring opportunities, we welcome relevant enquiries.</p></div>
+<div class="contact-grid">
+<div class="contact-card"><h3 style="font-size:29px">Elevanta Executive Solutions Ltd.</h3><p>International Recruitment & Executive Search</p><div class="gold-line"></div>
+<p><strong>Primary Email</strong><br><a href="mailto:david.o.elevantapartner@gmail.com">david.o.elevantapartner@gmail.com</a></p>
+<p><strong>Additional Email</strong><br><a href="mailto:samdavid.elevantapartners@gmail.com">samdavid.elevantapartners@gmail.com</a></p>
+<p><strong>Business Focus</strong><br>International Recruitment • Executive Search • Talent Solutions</p>
+<p><strong>Markets of Focus</strong><br>Europe • United Kingdom • North America • Asia • Australia</p></div>
+<div class="panel"><h3>Send an Enquiry</h3>
+<form class="contact-form" id="contactForm">
+<label for="name">Full Name</label><input id="name" name="name" required placeholder="Enter your full name">
+<label for="email">Email Address</label><input id="email" name="email" type="email" required placeholder="Enter your email">
+<label for="type">I am contacting as</label><select id="type" name="type"><option>Employer / Organisation</option><option>Candidate / Professional</option><option>Business Partnership</option><option>General Enquiry</option></select>
+<label for="message">Your Message</label><textarea id="message" name="message" required placeholder="Tell us how we can assist you"></textarea>
+<button class="btn" type="submit">PREPARE EMAIL ENQUIRY</button>
+<p style="font-size:11px;color:var(--text);margin-top:12px">This form opens your email application with the enquiry details. It does not directly submit or store information on this website.</p>
+</form></div></div></div></section>
+</main>
+
+<footer><div class="container">
+<div class="footer-grid">
+<div><div class="brand" style="margin-bottom:18px"><div class="brand-mark">E</div><div class="brand-name" style="color:white">ELEVANTA<small>EXECUTIVE SOLUTIONS LTD.</small></div></div>
+<p>Bridging global talent and organisational opportunities through trusted recruitment partnerships.</p></div>
+<div><h3>Explore</h3><a href="#about">About Us</a><a href="#services">Our Services</a><a href="#industries">Industries</a><a href="#markets">Markets</a></div>
+<div><h3>Connect</h3><a href="#employers">For Employers</a><a href="#candidates">For Candidates</a><a href="#contact">Contact Us</a><a href="mailto:david.o.elevantapartner@gmail.com">Email Elevanta</a></div>
+</div>
+<div class="footer-bottom">© <span id="year"></span> Elevanta Executive Solutions Ltd. All rights reserved.
+<p class="disclaimer">Website information describes the company's intended service portfolio and strategic markets. Specific services and engagements are subject to availability, contractual agreement and applicable laws. No office locations, client relationships, placements or professional credentials are implied unless expressly stated and independently verified.</p>
+</div></div></footer>
+
+<script>
+const menuBtn=document.getElementById('menuBtn');
+const navlinks=document.getElementById('navlinks');
+menuBtn.addEventListener('click',()=>{
+navlinks.classList.toggle('open');
+menuBtn.textContent=navlinks.classList.contains('open')?'✕':'☰';
+});
+document.querySelectorAll('.navlinks a').forEach(link=>{
+link.addEventListener('click',()=>{
+navlinks.classList.remove('open');
+menuBtn.textContent='☰';
+});
+});
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('contactForm').addEventListener('submit',function(event){
+event.preventDefault();
+const name=document.getElementById('name').value;
+const email=document.getElementById('email').value;
+const type=document.getElementById('type').value;
+const message=document.getElementById('message').value;
+const subject=encodeURIComponent('Website Enquiry - '+type);
+const body=encodeURIComponent('Name: '+name+'\nEmail: '+email+'\nEnquiry type: '+type+'\n\nMessage:\n'+message);
+window.location.href='mailto:david.o.elevantapartner@gmail.com?subject='+subject+'&body='+body;
+});
+</script>
+</body>
+</html>
